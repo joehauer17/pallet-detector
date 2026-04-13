@@ -1,0 +1,11 @@
+# Core Ollama client (used by original pallet_detector.py)
+ollama>=0.2.0
+
+# LangChain stack (used by pallet_detector_lc.py and warehouse_agent.py)
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+langchain-community>=0.3.0   # provides OutputFixingParser, ConversationBufferMemory
+
+# Pydantic (LangChain already requires this; pinned here for explicitness)
+pydantic>=2.0.0
